@@ -1,0 +1,163 @@
+
+@font-face {
+    font-family: 'Anime';
+    src: url('fontes/animeace2bb_ot/animeace2_bld.otf') format('truetype');
+}
+
+body {
+    background-color:rgb(139, 119, 255);
+    font-size: 20px;
+    color:  rgb(27, 0, 146);
+    font-family: 'Anime' ;
+}
+
+ul {
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    padding: 25px;
+}
+
+a {
+    color:  rgb(27, 0, 146);
+    text-decoration: none;
+}
+
+header img {
+        border-radius: 100%;
+        border: 5px solid rgb(27, 0, 146);
+    }
+
+.center {
+    text-align: center;
+}
+
+li img {
+    width: 40px;
+    height: 40px;
+}
+
+li {
+    display: flex;
+    justify-content: center;
+}
+
+li a {
+    margin: 20px;
+}
+
+li p { 
+    margin-left: 0% ;
+}
+
+nav a:hover {
+    color: rgb(140, 42, 206);
+}
+
+section {
+    color:  rgb(88, 0, 146);
+    font-size: 15px;
+    font-family: 'Anime';
+}
+
+.perguntas {
+  max-width: 520px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: rgba(46, 90, 184, 0.85); /* Azul escuro semitransparente */
+  border: 3px solid rgb(27, 0, 146); /* Rosa da borda do seu avatar */
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(112, 174, 216, 0.4);
+  font-family: 'Anime', monospace;
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.perguntas h3 {
+  margin-top: 0;
+  color: #ff99cc;
+  text-shadow: 2px 2px 0px #000000;
+  font-size: 26px;
+  text-align: center;
+}
+
+/* Caixas de texto (Nome e Comentário) do HTML Comment Box */
+#HCB_comment_box textarea,
+#HCB_comment_box input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: #081236 !important; /* Azul bem escuro */
+  border: 2px solid #5c9ce6 !important; /* Azul claro brilhante */
+  border-radius: 6px;
+  color: #ffffff !important;
+  font-family: 'Anime', monospace !important;
+  font-size: 19px;
+  box-sizing: border-box;
+}
+
+#HCB_comment_box textarea::placeholder,
+#HCB_comment_box input[type="text"]::placeholder {
+  color: #8cb8f0;
+}
+
+/* Botão de enviar */
+#HCB_comment_box input[type="submit"],
+#HCB_comment_box input[type="button"],
+#HCB_comment_box .btn{
+  background-color: #d87093 !important;
+  color: #ffffff !important;
+  border: 2px solid #ffffff !important;
+  padding: 6px 18px;
+  border-radius: 6px;
+  font-family: 'Anime', monospace !important;
+  font-size: 20px;
+  text-shadow: 1px 1px 0px #000;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#HCB_comment_box input[type="submit"]:hover {
+  background-color: #ff69b4;
+  transform: scale(1.05);
+}
+
+/* Cada comentário postado no mural */
+#HCB_comment_box .comment {
+  background-color: rgba(8, 18, 54, 0.9) !important;
+  border: 2px solid #5c9ce6 !important;
+  border-radius: 8px !important;
+  padding: 12px !important;
+  margin-top: 12px !important;
+  color: #ffffff !important;
+  text-align: left !important;
+  font-family: 'Anime' !important;
+}
+
+/* Nome de quem comentou */
+#HCB_comment_box .author-name {
+  color: #ff99cc;
+  font-weight: bold;
+  font-family: 'Anime' !important;
+}
+
+/* Esconde o título padrão do widget */
+#HCB_comment_box h3 {
+  display: none;
+}
+
+#HCB_comment_box .home-desc,
+#HCB_comment_box a[href*="rss"] 
+{ display: none !important; }
+
+
+
+
+
+
+
+
+
+
+
+
